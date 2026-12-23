@@ -88,8 +88,7 @@ expyrun path/to/config.yml --debug  # Run in a debug-specific folder and using t
 Your code must expose a function with the following signature:
 
 ``` python
-def entry_point(name: str, config: dict) -> None:
-    ...
+def entry_point(name: str, config: dict) -> None: ...
 ```
 
 -   `name`: the experiment name
